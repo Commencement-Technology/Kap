@@ -36,7 +36,7 @@
     "@sentry/browser": "^6.2.2",
     "@sentry/electron": "^2.4.0",
     "@sindresorhus/to-milliseconds": "^1.2.0",
-    "ajv": "^6.12.2",
+    "ajv": "^8.18.0",
     "aperture": "^6.1.2",
     "base64-img": "^1.0.4",
     "classnames": "^2.2.6",
